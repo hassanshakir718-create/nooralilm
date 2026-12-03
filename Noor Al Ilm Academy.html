@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Noor Al Ilm Academy: authentic Quranic education online for children, girls and women. Qaida, Nazra, Hifz, Tajweed, Qirat, Tarjuma, Tafseer. Free trial class.">
+<title>Noor Al Ilm Academy - Learn Quran Online</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Noto+Nastaliq+Urdu&display=swap">
+<style>
+:root{--bg:#fbf6ea;--text:#1f2a22;--card:#fffdf6;--green:#1f5a34;--dgreen:#1c4a2b;--gold:#b88a2e;--lgold:#e3c068;--mint:#dfe8d0;--muted:#5d665f;--line:#e2d6b4;--sh:rgba(60,45,10,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121410;--text:#efeadb;--card:#1b1e17;--green:#7fc394;--gold:#d9b25a;--mint:#1f2a1d;--muted:#aab0a5;--line:#3a3c2c;--sh:rgba(0,0,0,.5)}}
+:root[data-theme="dark"]{--bg:#121410;--text:#efeadb;--card:#1b1e17;--green:#7fc394;--gold:#d9b25a;--mint:#1f2a1d;--muted:#aab0a5;--line:#3a3c2c;--sh:rgba(0,0,0,.5)}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+body.ur{direction:rtl;font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;line-height:2.1}
+body.ur en,body:not(.ur) ur{display:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.cal{font-family:"Aref Ruqaa",serif;color:var(--gold);font-size:18px;line-height:1;display:block;direction:rtl}
+.lt{font-family:Georgia,serif;font-size:20px;color:var(--dgreen);line-height:1.1}
+body.ur .lt{font-family:inherit;font-size:16px}
+.links{display:flex;gap:14px;font-size:13px;margin-inline-start:auto;overflow-x:auto}
+.links a{text-decoration:none;white-space:nowrap;color:var(--text);padding-bottom:2px;border-bottom:2px solid transparent}
+.links a.act{color:var(--green);font-weight:bold;border-bottom-color:var(--green)}
+.lb{border:1.5px solid var(--gold);background:transparent;color:var(--gold);border-radius:14px;padding:2px 9px;font-size:12px;cursor:pointer}
+.lb.on{background:var(--gold);color:#fff}
+.wab{background:var(--green);color:#fff;text-decoration:none;font-size:12px;font-weight:bold;padding:7px 12px;border-radius:7px;direction:ltr}
+.pg{display:none;min-height:60vh}
+.pg.on{display:block}
+.hero{max-width:1000px;margin:auto;padding:22px 16px 10px;display:grid;gap:12px;align-items:center}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr 1fr}}
+.hero .ar{font-family:"Aref Ruqaa",serif;color:var(--gold);font-size:46px;line-height:1.1;direction:rtl;margin:0}
+.hero h1{font-family:Georgia,serif;color:var(--dgreen);font-size:38px;line-height:1.1;margin:0 0 8px}
+body.ur .hero h1{font-family:inherit;font-size:30px}
+.hero h2{font-size:15px;font-weight:normal;margin:0 0 8px}
+.hero p{font-size:13px;color:var(--muted);margin:6px 0}
+.btn{display:inline-block;text-decoration:none;font-weight:bold;font-size:14px;padding:11px 18px;border-radius:7px;margin:8px 6px 0 0;border:2px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+body.ur .btn{margin:8px 0 0 6px}
+.btn.o{background:transparent;color:var(--green)}
+.btn.g{background:var(--lgold);border-color:var(--lgold);color:#1c1c10}
+.art{width:100%;height:auto;border-radius:12px;background:linear-gradient(135deg,#efe3bf,#c9d6a8)}
+.chips{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;font-size:12px;padding:6px 16px 4px;max-width:1000px;margin:auto}
+.chips span::before{content:"◆ ";color:var(--gold)}
+.sec{max-width:1000px;margin:auto;padding:14px 16px}
+.sec h2{text-align:center;font-family:Georgia,serif;color:var(--dgreen);margin:6px 0 2px;font-size:24px}
+body.ur .sec h2{font-family:inherit}
+.sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.cc{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 2px 6px var(--sh)}
+.cc svg{display:block;width:100%;height:auto}
+.cc div{padding:10px;text-align:center}
+.cc h3{margin:0 0 3px;font-size:15px;color:var(--green)}
+.cc p{margin:0;font-size:12px;color:var(--muted)}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;box-shadow:0 2px 6px var(--sh);text-align:center}
+.av{width:62px;height:62px;border-radius:50%;background:var(--dgreen);color:var(--lgold);font-weight:bold;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 6px;font-family:Arial,sans-serif;border:3px solid var(--lgold)}
+.av.big{width:96px;height:96px;font-size:34px}
+.card h3{margin:0;font-size:16px;color:var(--text)}
+.rl{color:var(--gold);font-size:12px;font-weight:bold;margin:3px 0}
+.card p{margin:3px 0;font-size:12px;color:var(--muted)}
+.det{max-width:700px;margin:auto;padding:14px 16px}
+.det .art2{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.det .art2 svg{display:block;width:100%;height:auto}
+.det h2{font-family:Georgia,serif;color:var(--dgreen);margin:12px 0 4px}
+body.ur .det h2{font-family:inherit}
+.det p{font-size:15px}
+.back{display:inline-block;margin:8px 0;color:var(--green);font-weight:bold;text-decoration:none;font-size:14px}
+.lk{display:inline-block;background:var(--card);border:1px solid var(--gold);color:var(--green);border-radius:16px;padding:2px 12px;margin:3px;text-decoration:none;font-size:13px}
+.det ul{padding-inline-start:20px;font-size:15px}
+.det h4{margin:14px 0 4px;color:var(--gold)}
+.fees{background:var(--mint);padding:18px 16px}
+.ft{max-width:620px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fr{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:12px;font-size:14px}
+.pill{color:#fff;font-size:11px;font-weight:bold;border-radius:10px;padding:2px 10px;white-space:nowrap;background:#2c6e8f}
+.fee{font-weight:bold;color:var(--dgreen);white-space:nowrap}
+.fn{text-align:center;font-size:12px;color:var(--muted);margin:10px 0 0}
+.cta{background:var(--dgreen);color:#fff;text-align:center;padding:16px;font-size:13px}
+.cta p{margin:0 0 8px}
+label{display:block;font-size:13px;font-weight:bold;margin-top:8px}
+input,select{width:100%;box-sizing:border-box;padding:11px;margin:3px 0;border:1px solid var(--line);border-radius:8px;font-size:16px;background:var(--bg);color:var(--text)}
+.form{max-width:560px;margin:auto;text-align:start}
+.go{width:100%;margin:10px 0 0}
+.note{font-size:12px;color:var(--muted)}
+.res{border:2px solid var(--gold);border-radius:10px;padding:12px;margin-top:12px;text-align:center}
+.res[hidden]{display:none}
+.foot{background:var(--dgreen);color:#fff;padding:18px 16px 78px;font-size:12px}
+.foot .in{max-width:1000px;margin:auto;display:grid;gap:14px}
+@media(min-width:760px){.foot .in{grid-template-columns:2fr 1fr 2fr}}
+.foot b{color:var(--lgold);font-size:14px}
+.foot a{color:#fff}
+.copy{text-align:center;margin-top:14px;color:var(--lgold)}
+.wa{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;text-decoration:none;font-weight:bold;padding:12px 18px;border-radius:30px;box-shadow:0 3px 10px rgba(0,0,0,.3);direction:ltr}
+</style>
+</head>
+<body>
+
+<div class="nav">
+<a class="logo" href="#home" aria-label="Noor Al Ilm Academy"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V22q0-10 9-12 1-5 3-7 2 2 3 7 9 2 9 12v12z" fill="#b88a2e"/><path d="M14 34v-8a6 6 0 0 1 12 0v8z" fill="#fbf6ea"/></svg><span><span class="cal">نور العلم</span><span class="lt"><en>Noor Al Ilm Academy</en><ur>نور العلم اکیڈمی</ur></span></span></a>
+<div class="links"><a data-p="home" href="#home"><en>Home</en><ur>ہوم</ur></a><a data-p="courses" href="#courses"><en>Courses</en><ur>کورسز</ur></a><a data-p="teachers" href="#teachers"><en>Teachers</en><ur>اساتذہ</ur></a><a data-p="fees" href="#fees"><en>Fees</en><ur>فیس</ur></a><a data-p="about" href="#about"><en>About</en><ur>ہمارے بارے میں</ur></a><a data-p="admission" href="#admission"><en>Admission</en><ur>داخلہ</ur></a><a data-p="contact" href="#contact"><en>Contact</en><ur>رابطہ</ur></a></div>
+<button class="lb" id="bEn" type="button" aria-label="English">EN</button><button class="lb" id="bUr" type="button" aria-label="اردو">اردو</button>
+<a class="wab" href="https://wa.me/923100107622">WhatsApp +92 310 0107622</a>
+</div>
+
+<div class="pg" id="pg-home">
+<div class="hero">
+<div>
+<p class="ar">نور العلم</p>
+<h1><en>Noor Al Ilm Academy</en><ur>نور العلم اکیڈمی</ur></h1>
+<h2><en>Authentic Quranic Education Online — For Children, Girls &amp; Women</en><ur>مستند قرآنی تعلیم آن لائن — بچوں، طالبات اور خواتین کے لیے</ur></h2>
+<p><en>Learn Quran with qualified teachers from the comfort of your home. One-on-one live classes, Tajweed, Hifz and Nazra programs tailored for students in the UK, USA and Canada.</en><ur>مستند اساتذہ سے گھر بیٹھے قرآن سیکھیں۔ ون آن ون لائیو کلاسز، تجوید، حفظ اور ناظرہ کے پروگرام، برطانیہ، امریکہ اور کینیڈا کے طلبہ کے لیے بھی۔</ur></p>
+<a class="btn" href="#admission"><en>Enroll Now →</en><ur>ابھی داخلہ لیں ←</ur></a><a class="btn o" href="https://wa.me/923100107622"><en>Chat on WhatsApp</en><ur>واٹس ایپ پر بات کریں</ur></a>
+</div>
+<svg class="art" viewBox="0 0 400 190" role="img" aria-label="Mosque illustration"><g fill="#b88a2e" opacity=".9"><path d="M120 170V105Q120 55 200 55Q280 55 280 105V170Z"/><rect x="190" y="30" width="20" height="30" rx="2"/><path d="M200 8l10 22h-20z"/><rect x="60" y="80" width="22" height="90"/><path d="M71 52l11 28H60z"/><rect x="318" y="80" width="22" height="90"/><path d="M329 52l11 28h-22z"/><path d="M20 170v-30q0-22 22-22t22 22v30z" opacity=".7"/><path d="M336 170v-30q0-22 22-22t22 22v30z" opacity=".7"/></g><g fill="#fbf6ea"><path d="M170 170v-30a30 30 0 0 1 60 0v30z"/><circle cx="200" cy="96" r="9"/></g><g stroke="#b88a2e" stroke-width="1.5"><line x1="30" y1="0" x2="30" y2="40"/><line x1="372" y1="0" x2="372" y2="50"/></g><g fill="#e3c068"><rect x="23" y="40" width="14" height="22" rx="4"/><rect x="365" y="50" width="14" height="22" rx="4"/></g></svg>
+</div>
+<div class="chips"><span><en>Certified Teachers</en><ur>مستند اساتذہ</ur></span><span><en>Flexible Timings (UK/USA/Canada TZ)</en><ur>لچکدار اوقات (برطانیہ/امریکہ/کینیڈا کے وقت کے مطابق)</ur></span><span><en>Online Worldwide</en><ur>دنیا بھر میں آن لائن</ur></span></div>
+<div class="sec" style="text-align:center"><a class="btn" href="#courses"><en>View Courses</en><ur>کورسز دیکھیں</ur></a><a class="btn o" href="#teachers"><en>Meet Our Teachers</en><ur>اساتذہ سے ملیں</ur></a><a class="btn o" href="#fees"><en>Fees</en><ur>فیس</ur></a></div>
+</div>
+
+<div class="pg" id="pg-courses"><div class="sec">
+<h2><en>Our Courses</en><ur>ہمارے کورسز</ur></h2>
+<p class="sub"><en>Tap a course to see its details</en><ur>تفصیل دیکھنے کے لیے کورس پر ٹیپ کریں</ur></p>
+<div class="grid" id="cl"></div>
+</div></div>
+
+<div class="pg" id="pg-teachers"><div class="sec">
+<h2><en>Meet Our Qualified Teachers</en><ur>ہمارے مستند اساتذہ سے ملیں</ur></h2>
+<p class="sub"><en>Dedicated, Experienced &amp; Caring. Tap a teacher to see the profile.</en><ur>مخلص، تجربہ کار اور شفیق۔ پروفائل دیکھنے کے لیے استاد پر ٹیپ کریں۔</ur></p>
+<div class="tg" id="tl"></div>
+</div></div>
+
+<div class="pg" id="pg-fees"><div class="fees">
+<h2 style="text-align:center;font-family:Georgia,serif;color:var(--dgreen);margin:4px 0"><en>Our Fees</en><ur>ہماری فیس</ur></h2>
+<p class="sub"><en>Affordable &amp; Transparent</en><ur>مناسب اور شفاف</ur></p>
+<div class="ft"><div class="fr"><span class="pill"><en>Live 1-on-1</en><ur>لائیو ون آن ون</ur></span><span><en>Online Quran classes</en><ur>آن لائن قرآن کلاسز</ur></span><span class="fee"><en>50 USD / month</en><ur>ماہانہ 50 ڈالر</ur></span></div></div>
+<p class="fn"><en>*All classes are 1-on-1 live via Zoom/Google Meet. Free trial class available.</en><ur>*تمام کلاسز زوم / گوگل میٹ پر ون آن ون لائیو ہوتی ہیں۔ مفت ٹرائل کلاس دستیاب ہے۔</ur></p>
+<p style="text-align:center"><a class="btn" href="#admission"><en>Book Free Trial</en><ur>مفت ٹرائل بُک کریں</ur></a></p>
+</div></div>
+
+<div class="pg" id="pg-about"><div class="sec">
+<h2><en>About Us</en><ur>ہمارے بارے میں</ur></h2>
+<p class="sub" style="font-size:15px"><en>Noor Al Ilm Academy is an online Quran academy teaching Qaida, Nazra, Hifz, Tajweed, Qirat, Tarjuma, Tafseer, Namaz and Duas and Basic Arabic to children, girls, women and adults, with qualified teachers and personal attention.</en><ur>نور العلم اکیڈمی ایک آن لائن قرآن اکیڈمی ہے جو مستند اساتذہ اور ذاتی توجہ کے ساتھ بچوں، طالبات، خواتین اور بڑوں کو قاعدہ، ناظرہ، حفظ، تجوید، قراءت، ترجمہ، تفسیر، نماز و دعائیں اور بنیادی عربی سکھاتی ہے۔</ur></p>
+<p style="text-align:center"><a class="btn" href="#teachers"><en>Meet Our Teachers</en><ur>اساتذہ سے ملیں</ur></a></p>
+</div></div>
+
+<div class="pg" id="pg-admission"><div class="sec">
+<h2><en>Admission Form</en><ur>داخلہ فارم</ur></h2>
+<p class="sub"><en>Free trial class before admission</en><ur>داخلے سے پہلے مفت ٹرائل کلاس</ur></p>
+<div class="card form">
+<form id="f">
+<label for="sn"><en>Student name</en><ur>طالب علم کا نام</ur></label><input id="sn" required>
+<label for="pn"><en>Parent / guardian name</en><ur>والد / سرپرست کا نام</ur></label><input id="pn" required>
+<label for="ag"><en>Age</en><ur>عمر</ur></label><input id="ag" type="number" min="3" max="99" required>
+<label for="gn"><en>Student is</en><ur>طالب علم</ur></label><select id="gn"><option value="Male">Male / لڑکا</option><option value="Female">Female / لڑکی</option></select>
+<label for="co"><en>Course</en><ur>کورس</ur></label><select id="co"><option value="Qaida">Qaida / قاعدہ</option><option value="Nazra Quran">Nazra / ناظرہ</option><option value="Hifz-e-Quran">Hifz / حفظ</option><option value="Tajweed">Tajweed / تجوید</option><option value="Qirat">Qirat / قراءت</option><option value="Tarjuma">Tarjuma / ترجمہ</option><option value="Tafseer">Tafseer / تفسیر</option><option value="Namaz and Duas">Namaz and Duas / نماز اور دعائیں</option><option value="Basic Arabic">Basic Arabic / بنیادی عربی</option></select>
+<label for="ct"><en>Country and city</en><ur>ملک اور شہر</ur></label><input id="ct" required>
+<label for="tm"><en>Preferred class time</en><ur>پسندیدہ وقت</ur></label><input id="tm">
+<label for="ph"><en>Contact number (WhatsApp)</en><ur>رابطہ نمبر (واٹس ایپ)</ur></label><input id="ph" type="tel" dir="ltr" pattern="[0-9+ ()\-]{7,20}" required>
+<button class="btn go" type="submit"><en>Submit Admission Request</en><ur>داخلہ کی درخواست بھیجیں</ur></button>
+</form>
+<div id="res" class="res" hidden><p><b><en>Almost done! Choose how to send your request. It reaches us only after you tap Send.</en><ur>تقریباً مکمل! درخواست بھیجنے کا طریقہ چنیں۔ آپ کے Send دبانے کے بعد ہی یہ ہم تک پہنچے گی۔</ur></b></p><a class="btn" id="rw" href="#admission"><en>Send on WhatsApp</en><ur>واٹس ایپ پر بھیجیں</ur></a><a class="btn o" id="re" href="#admission"><en>Send by Email</en><ur>ای میل پر بھیجیں</ur></a></div>
+<p class="note"><en>Your details are prepared in a WhatsApp or email message for you to send. We will reply on WhatsApp.</en><ur>آپ کی معلومات واٹس ایپ یا ای میل پیغام میں تیار ہو جاتی ہیں، جسے آپ بھیجتے ہیں۔ ہم واٹس ایپ پر جواب دیں گے۔</ur></p>
+</div>
+</div></div>
+
+<div class="pg" id="pg-contact"><div class="sec">
+<h2><en>Contact Us</en><ur>رابطہ کریں</ur></h2>
+<p class="sub"><en>We reply on WhatsApp</en><ur>ہم واٹس ایپ پر جواب دیتے ہیں</ur></p>
+<div class="tg">
+<div class="card"><h3>WhatsApp</h3><p dir="ltr">+92 310 0107622</p><a class="btn" href="https://wa.me/923100107622"><en>Chat now</en><ur>ابھی بات کریں</ur></a></div>
+<div class="card"><h3><en>Email</en><ur>ای میل</ur></h3><p>contact@nooralilm.com</p><a class="btn o" href="mailto:contact@nooralilm.com"><en>Send email</en><ur>ای میل بھیجیں</ur></a></div>
+</div>
+</div></div>
+
+<div class="pg" id="dyn"></div>
+
+<div class="cta"><p><en>Join families learning with Noor Al Ilm Academy: authentic, safe and caring Quran education.</en><ur>نور العلم اکیڈمی کے ساتھ قرآن سیکھنے والے گھرانوں میں شامل ہوں: مستند، محفوظ اور شفیق قرآنی تعلیم۔</ur></p><a class="btn g" href="https://wa.me/923100107622"><en>Contact via WhatsApp</en><ur>رابطہ بذریعہ واٹس ایپ</ur> <span dir="ltr">+92 310 0107622</span></a></div>
+
+<div class="foot"><div class="in">
+<div><b><en>Noor Al Ilm Academy</en><ur>نور العلم اکیڈمی</ur></b><br><en>Empowering learners with authentic Quran education online.</en><ur>آن لائن مستند قرآنی تعلیم کے ذریعے طلبہ کو بااختیار بنانا۔</ur></div>
+<div><b><en>Quick Links</en><ur>اہم لنکس</ur></b><br><a href="#home"><en>Home</en><ur>ہوم</ur></a> · <a href="#courses"><en>Courses</en><ur>کورسز</ur></a> · <a href="#teachers"><en>Teachers</en><ur>اساتذہ</ur></a> · <a href="#fees"><en>Fees</en><ur>فیس</ur></a> · <a href="#about"><en>About</en><ur>ہمارے بارے میں</ur></a></div>
+<div><b><en>Contact Us</en><ur>رابطہ کریں</ur></b><br>WhatsApp: <a href="https://wa.me/923100107622" dir="ltr">+92 310 0107622</a><br><en>Email</en><ur>ای میل</ur>: <a href="mailto:contact@nooralilm.com">contact@nooralilm.com</a></div>
+</div><div class="copy"><en>© 2026 Noor Al Ilm Academy · All Rights Reserved</en><ur>© 2026 نور العلم اکیڈمی · جملہ حقوق محفوظ ہیں</ur></div></div>
+
+<a class="wa" href="https://wa.me/923100107622">WhatsApp</a>
+
+<script>
+function T(a){return '<en>'+a[0]+'</en><ur>'+a[1]+'</ur>'}
+var BK='<path d="M100 38Q70 26 38 34V90Q70 82 100 94Q130 82 162 90V34Q130 26 100 38Z" fill="#fffdf6" stroke="#b88a2e" stroke-width="3"/><path d="M100 38V94" stroke="#b88a2e" stroke-width="2"/><g stroke="#c9b27a" stroke-width="2"><path d="M50 46Q70 42 90 48M50 56Q70 52 90 58M50 66Q70 62 90 68M110 48Q130 42 150 46M110 58Q130 52 150 56M110 68Q130 62 150 66"/></g>';
+var ST='<path d="M70 114L100 94L130 114" fill="none" stroke="#7a5a1c" stroke-width="6" stroke-linecap="round"/>';
+var AF='font-family="Aref Ruqaa,serif" text-anchor="middle"';
+var ART={
+qaida:['#dfe8d0','<rect x="48" y="18" width="104" height="84" rx="8" fill="#fffdf6" stroke="#b88a2e" stroke-width="3"/><text x="100" y="55" font-size="30" '+AF+' fill="#1c4a2b">ا ب ت</text><text x="100" y="90" font-size="30" '+AF+' fill="#b88a2e">ث ج ح</text>'],
+nazra:['#efe3bf',ST+BK],
+hifz:['#cfe0d6',ST+'<rect x="62" y="12" width="76" height="92" rx="6" fill="#1c4a2b" stroke="#e3c068" stroke-width="3"/><rect x="72" y="22" width="56" height="72" rx="4" fill="none" stroke="#e3c068"/><path d="M106 48a14 14 0 1 0 0 28a11 11 0 1 1 0-28z" fill="#e3c068"/><path d="M118 40l2 5 5 1-4 3 1 5-4-3-5 3 2-5-4-3 5-1z" fill="#e3c068"/><path d="M130 104v14l6-5 6 5v-14" fill="#b88a2e"/>'],
+tajweed:['#f3e3c3','<text x="100" y="72" font-size="46" '+AF+'><tspan fill="#2c6e8f">ن</tspan><tspan fill="#c7862b">م</tspan><tspan fill="#3b8a4c">ق</tspan></text><path d="M40 92q15-12 30 0t30 0t30 0t30 0" fill="none" stroke="#b88a2e" stroke-width="3"/>'],
+qirat:['#e6dcc8',BK+'<g fill="none" stroke="#b88a2e" stroke-width="3" stroke-linecap="round"><path d="M172 48q8 12 0 24M182 40q14 20 0 40"/></g>'],
+tarjuma:['#d9e4ea','<rect x="30" y="28" width="56" height="64" rx="8" fill="#fffdf6" stroke="#2c6e8f" stroke-width="3"/><rect x="114" y="28" width="56" height="64" rx="8" fill="#fffdf6" stroke="#2c6e8f" stroke-width="3"/><text x="58" y="72" font-size="34" '+AF+' fill="#1c4a2b">ع</text><text x="142" y="70" font-size="32" font-family="Georgia,serif" text-anchor="middle" fill="#2c6e8f">A</text><path d="M92 54h16m-6-6l6 6-6 6M108 70H92m6-6l-6 6 6 6" fill="none" stroke="#b88a2e" stroke-width="3"/>'],
+tafseer:['#e8dff0','<g stroke="#e3c068" stroke-width="3" stroke-linecap="round"><path d="M100 26V8M70 32L58 18M130 32L142 18M48 44L32 38M152 44L168 38"/></g><g transform="translate(0 6)">'+BK+'</g>'],
+namaz:['#d6e6d3','<rect x="52" y="10" width="96" height="102" rx="6" fill="#1c4a2b"/><path d="M66 106V58Q66 30 100 24Q134 30 134 58V106Z" fill="#fffdf6"/><path d="M82 106V62Q82 46 100 42Q118 46 118 62V106Z" fill="#b88a2e"/><circle cx="100" cy="30" r="3" fill="#e3c068"/>'],
+arabic:['#f2dcc8','<text x="100" y="72" font-size="46" '+AF+' fill="#1c4a2b">عربی</text><path d="M60 88h80" stroke="#b88a2e" stroke-width="3"/><text x="100" y="108" font-size="14" font-family="Georgia,serif" text-anchor="middle" fill="#7a5a1c">A B C · ا ب ج</text>']
+};
+function art(k){var a=ART[k];return '<svg viewBox="0 0 200 120" role="img" aria-label="'+k+'"><rect width="200" height="120" fill="'+a[0]+'"/>'+a[1]+'</svg>'}
+var C=[
+{id:'qaida',n:['Qaida','قاعدہ'],d:['Start from Noorani Qaida: learn the Arabic letters, their sounds and how they join. This is the foundation for reading the Quran.','نورانی قاعدہ سے آغاز کریں: عربی حروف، ان کی آوازیں اور انہیں ملانا سیکھیں۔ یہی قرآن پڑھنے کی بنیاد ہے۔'],t:['ikra']},
+{id:'nazra',n:['Nazra Quran','ناظرہ قرآن'],d:['Read the Quran fluently with correct pronunciation.','درست تلفظ کے ساتھ روانی سے قرآن پڑھنا سیکھیں۔'],t:['ikra']},
+{id:'hifz',n:['Hifz-e-Quran','حفظِ قرآن'],d:['Memorize the Quran with expert guidance, daily revision and a clear plan.','ماہر رہنمائی، روزانہ دہرائی اور واضح منصوبے کے ساتھ قرآن حفظ کریں۔'],t:[]},
+{id:'tajweed',n:['Tajweed','تجوید'],d:['Learn the rules of Tajweed so that every letter is recited correctly.','تجوید کے قواعد سیکھیں تاکہ ہر حرف درست ادا ہو۔'],t:['umar']},
+{id:'qirat',n:['Qirat','قراءت'],d:['Learn to recite the Quran beautifully and correctly.','قرآن کو خوبصورت اور درست انداز میں پڑھنا سیکھیں۔'],t:['umar']},
+{id:'tarjuma',n:['Tarjuma','ترجمہ'],d:['Understand the meaning of the Quran with Urdu / English translation.','اردو / انگریزی ترجمے کے ساتھ قرآن کا مفہوم سمجھیں۔'],t:['umar','ikra']},
+{id:'tafseer',n:['Tafseer','تفسیر'],d:['Go deeper into the Quran through Tafseer: its context and explanation.','تفسیر کے ذریعے قرآن کے پس منظر اور تشریح کو گہرائی سے سمجھیں۔'],t:['umar','ikra']},
+{id:'namaz',n:['Namaz & Duas','نماز اور دعائیں'],d:['Learn Namaz step by step, Masnoon Duas and daily Sunnahs.','نماز مرحلہ وار، مسنون دعائیں اور روزمرہ کی سنتیں سیکھیں۔'],t:[]},
+{id:'arabic',n:['Basic Arabic','بنیادی عربی'],d:['Learn basic Arabic to understand the language of the Quran.','قرآن کی زبان سمجھنے کے لیے بنیادی عربی سیکھیں۔'],t:[]}
+];
+var H=[
+{id:'hasan',i:'PH',n:['Professor Hasan Shakir','پروفیسر حسن شاکر'],r:['Head Teacher','سربراہ استاد'],q:[['Master’s, University of Karachi','ماسٹرز، جامعہ کراچی'],['General History and Islamic Studies','جنرل ہسٹری اور اسلامک اسٹڈیز']]},
+{id:'umar',i:'UR',n:['Hafiz Muhammad Umar Ramzan','حافظ محمد عمر رمضان'],r:['Alim · Fazil · Qari','عالم · فاضل · قاری'],q:[['Alim and Fazil','عالم و فاضل'],['Dars-e-Nizami (complete)','درسِ نظامی (مکمل)'],['Tajweed course','تجوید کورس'],['Tarjuma and Tafseer course','ترجمہ و تفسیر کورس'],['Qirat course','قراءت کورس']]},
+{id:'ikra',i:'IH',n:['Qariya Ikra Hasan','قاریہ اقرا حسن'],r:['Alima · Qaria · For Girls &amp; Women','عالمہ · قاریہ · طالبات و خواتین کے لیے'],q:[['Alima and Qaria','عالمہ و قاریہ'],['Tarjuma course','ترجمہ کورس'],['Tafseer course','تفسیر کورس'],['Quran Nazra','ناظرہ قرآن'],['Expert in Qaida','قاعدہ میں مہارت']]}
+];
+function by(l,id){return l.filter(function(x){return x.id===id})[0]}
+document.getElementById('cl').innerHTML=C.map(function(c){return '<a class="cc" href="#c-'+c.id+'">'+art(c.id)+'<div><h3>'+T(c.n)+'</h3><p>'+T(['View details →','تفصیل دیکھیں ←'])+'</p></div></a>'}).join('');
+document.getElementById('tl').innerHTML=H.map(function(h){return '<a class="cc" href="#t-'+h.id+'"><div><div class="av" style="margin:6px auto">'+h.i+'</div><h3 style="color:var(--text)">'+T(h.n)+'</h3><p class="rl">'+T(h.r)+'</p><p>'+T(['View profile →','پروفائل دیکھیں ←'])+'</p></div></a>'}).join('');
+function cDetail(c){
+var ts=c.t.map(function(id){var h=by(H,id);return '<a class="lk" href="#t-'+id+'">'+T(h.n)+'</a>'}).join('');
+return '<div class="det"><a class="back" href="#courses">'+T(['← All Courses','← تمام کورسز'])+'</a><div class="art2">'+art(c.id)+'</div><h2>'+T(c.n)+'</h2><p>'+T(c.d)+'</p>'+(ts?'<h4>'+T(['Taught by','پڑھانے والے'])+'</h4>'+ts:'')+'<p><a class="btn" href="#admission">'+T(['Enroll in this course','اس کورس میں داخلہ لیں'])+'</a><a class="btn o" href="https://wa.me/923100107622">'+T(['Ask on WhatsApp','واٹس ایپ پر پوچھیں'])+'</a></p></div>'}
+function tDetail(h){
+var cs=C.filter(function(c){return c.t.indexOf(h.id)>-1}).map(function(c){return '<a class="lk" href="#c-'+c.id+'">'+T(c.n)+'</a>'}).join('');
+return '<div class="det"><a class="back" href="#teachers">'+T(['← All Teachers','← تمام اساتذہ'])+'</a><div class="card"><div class="av big">'+h.i+'</div><h2 style="margin:6px 0">'+T(h.n)+'</h2><div class="rl">'+T(h.r)+'</div></div><h4>'+T(['Qualifications','تعلیم و اہلیت'])+'</h4><ul>'+h.q.map(function(x){return '<li>'+T(x)+'</li>'}).join('')+'</ul>'+(cs?'<h4>'+T(['Courses taught','پڑھائے جانے والے کورسز'])+'</h4>'+cs:'')+'<p><a class="btn" href="#admission">'+T(['Book Free Trial','مفت ٹرائل بُک کریں'])+'</a></p></div>'}
+function route(){
+var h=(location.hash||'#home').slice(1)||'home',page=h,on=null,d=document.getElementById('dyn');
+var m=h.match(/^(c|t)-(\w+)$/);
+if(m){var it=by(m[1]==='c'?C:H,m[2]);if(it){d.innerHTML=m[1]==='c'?cDetail(it):tDetail(it);on=d;page=m[1]==='c'?'courses':'teachers'}}
+else{on=document.getElementById('pg-'+h)}
+if(!on){on=document.getElementById('pg-home');page='home'}
+document.querySelectorAll('.pg').forEach(function(e){e.classList.toggle('on',e===on)});
+document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('act',a.getAttribute('data-p')===page)});
+window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+function setLang(l){
+document.body.classList.toggle('ur',l==='ur');
+document.documentElement.lang=l;
+document.getElementById('bUr').classList.toggle('on',l==='ur');
+document.getElementById('bEn').classList.toggle('on',l!=='ur');
+try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.getElementById('bEn').onclick=function(){setLang('en')};
+document.getElementById('bUr').onclick=function(){setLang('ur')};
+var s='en';try{s=localStorage.getItem('lang')||'en'}catch(e){}
+setLang(s);route();
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var v=function(i){return document.getElementById(i).value.trim()};
+var m='Assalamu Alaikum. Admission request, Noor Al Ilm Academy:\n'+
+'Student: '+v('sn')+'\nParent: '+v('pn')+'\nAge: '+v('ag')+'\nGender: '+v('gn')+
+'\nCourse: '+v('co')+'\nCountry/City: '+v('ct')+'\nPreferred time: '+(v('tm')||'Any')+'\nContact: '+v('ph');
+var q=encodeURIComponent(m);
+document.getElementById('rw').href='https://wa.me/923100107622?text='+q;
+document.getElementById('re').href='mailto:contact@nooralilm.com?subject='+encodeURIComponent('Admission request: '+v('sn'))+'&body='+q;
+var r=document.getElementById('res');r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
